@@ -1,0 +1,71 @@
+.portfolio {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  text-align: left;
+}
+
+.portfolio-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.portfolio-header p {
+  color: #888;
+  margin-top: 0;
+}
+
+.status {
+  margin-top: 2rem;
+}
+
+.status.error {
+  color: #e5484d;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.repo-card {
+  display: block;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.repo-card:hover {
+  border-color: #646cff;
+  transform: translateY(-2px);
+}
+
+.repo-card h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+.repo-card .tagline {
+  font-size: 0.9rem;
+  color: #aaa;
+  min-height: 2.5em;
+}
+
+.repo-card .meta {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.75rem;
+}
+
+.repo-card .language {
+  border: 1px solid #444;
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+}
