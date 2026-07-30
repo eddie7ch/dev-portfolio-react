@@ -10,7 +10,7 @@ app.use(cors());
 const PORT = process.env.PORT || 3001;
 const GITHUB_USERNAME = process.env.GITHUB_USERNAME || 'eddie7ch';
 
-app.get('/healthz', (_req, res) => {
+app.get('/health', (_req, res) => {
   res.status(200).json({ status: 'ok' });
 });
 

@@ -9,7 +9,7 @@ Built to demonstrate real, hands-on React/TypeScript frontend experience alongsi
 ## Structure
 
 - `client/` — Vite + React + TypeScript SPA
-- `server/` — Express + TypeScript API (`GET /api/repos`, `GET /healthz`)
+- `server/` — Express + TypeScript API (`GET /api/repos`, `GET /health`)
 
 ## Run locally
 
