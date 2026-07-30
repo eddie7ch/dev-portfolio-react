@@ -4,6 +4,8 @@ A solo full-stack project: **React + TypeScript** frontend and an **Express + Ty
 
 Built to demonstrate real, hands-on React/TypeScript frontend experience alongside a typed Node.js backend — end-to-end, solo-owned.
 
+**Live:** https://eddie7ch.github.io/dev-portfolio-react/ (frontend, GitHub Pages) · https://dev-portfolio-server-651554012781.us-central1.run.app (backend API, Google Cloud Run)
+
 ## Structure
 
 - `client/` — Vite + React + TypeScript SPA
@@ -29,5 +31,5 @@ Frontend runs at http://localhost:5173, backend at http://localhost:3001.
 
 ## Deploy
 
-- `server/`: containerize with a simple `node:22-slim` Dockerfile and deploy to any Node host (Cloud Run, Railway, Render).
-- `client/`: `npm run build` produces static files in `client/dist/` — deployable to GitHub Pages, Vercel, or Netlify. Set `VITE_API_BASE` to the deployed backend URL before building.
+- `server/`: deployed to **Google Cloud Run** via `gcloud run deploy --source .` (builds the `Dockerfile` with Cloud Build, no local Docker needed). Set `GITHUB_USERNAME` and optionally `ANTHROPIC_API_KEY` as env vars/secrets on the service.
+- `client/`: built with `GITHUB_PAGES=true npm run build` (sets the `/dev-portfolio-react/` base path), then published to the `gh-pages` branch with `npm run deploy`. Set `VITE_API_BASE` to the deployed backend URL before building.
