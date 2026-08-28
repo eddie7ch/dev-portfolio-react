@@ -2,14 +2,14 @@
 
 A solo full-stack project: **React + TypeScript** frontend and an **Express + TypeScript** backend that fetches my public GitHub repos and renders them as a live portfolio dashboard, with optional AI-generated (Anthropic Claude) taglines per project.
 
-Built to demonstrate real, hands-on React/TypeScript frontend experience alongside a typed Node.js backend — end-to-end, solo-owned.
+Built to demonstrate real, hands-on React/TypeScript frontend experience alongside a typed Node.js backend, end-to-end and solo-owned.
 
 **Live:** https://eddie7ch.github.io/dev-portfolio-react/ (frontend, GitHub Pages) · https://dev-portfolio-server-651554012781.us-central1.run.app (backend API, Google Cloud Run)
 
 ## Structure
 
-- `client/` — Vite + React + TypeScript SPA
-- `server/` — Express + TypeScript API (`GET /api/repos`, `GET /health`)
+- `client/`: Vite + React + TypeScript SPA
+- `server/`: Express + TypeScript API (`GET /api/repos`, `GET /health`)
 
 ## Run locally
 
