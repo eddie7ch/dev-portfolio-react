@@ -4,7 +4,7 @@ A solo full-stack project: **React + TypeScript** frontend and an **Express + Ty
 
 Built to demonstrate real, hands-on React/TypeScript frontend experience alongside a typed Node.js backend, end-to-end and solo-owned.
 
-**Live:** https://eddie7ch.github.io/dev-portfolio-react/ (frontend, GitHub Pages) · https://dev-portfolio-server-651554012781.us-central1.run.app (backend API, Google Cloud Run)
+**Live:** https://eddie7ch.github.io/dev-portfolio-react/ (frontend, GitHub Pages). The backend API's Cloud Run deployment is currently offline, so the live page will show a fetch error until it's redeployed — see [Deploy](#deploy) below to run it yourself.
 
 ## Structure
 
